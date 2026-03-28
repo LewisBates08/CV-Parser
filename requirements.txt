@@ -1,0 +1,16 @@
+# CV Parser Pipeline - Dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Core PDF extraction ───────────────────────────────────────────────────────
+pdfplumber>=0.10.0       # Primary PDF text extractor (layout-aware)
+pypdf>=3.0.0             # Fallback PDF extractor
+
+# ── Data validation & modelling ──────────────────────────────────────────────
+pydantic>=2.0.0          # Type-safe data models + validation
+email-validator>=2.0.0   # Used by pydantic's EmailStr
+
+# ── HTML templating ───────────────────────────────────────────────────────────
+jinja2>=3.1.0            # Renders the CV HTML template
+
+# ── Optional: PDF output (HTML → PDF) ────────────────────────────────────────
+# weasyprint>=60.0       # Uncomment to enable PDF rendering from HTML
